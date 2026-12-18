@@ -1,0 +1,32 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PLA Basic @WonderMaker ZR Ultra S",
+    "inherits": "WonderMaker PLA Basic @base",
+    "from": "system",
+    "setting_id": "GFSA70_20",
+    "instantiation": "true",
+    "compatible_printers": [
+        "WonderMaker ZR Ultra S 0.4 nozzle"
+    ],
+    "hot_plate_temp": [
+        "65"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "65"
+    ],
+    "nozzle_temperature": [
+            "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "220"
+    ],
+    "slow_down_min_speed": [
+        "10"
+    ],
+    "filament_max_volumetric_speed": [
+        "15"
+    ],
+    "pressure_advance": [
+        "0.034"
+    ]
+}

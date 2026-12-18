@@ -1,0 +1,23 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PLA Matte @WonderMaker ZR Ultra 0.2 nozzle",
+    "inherits": "WonderMaker PLA Matte @base",
+    "from": "system",
+    "setting_id": "GFSA71_13",
+    "instantiation": "true",
+    "compatible_printers": [
+        "WonderMaker ZR Ultra 0.2 nozzle"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_max_volumetric_speed": [
+        "2"
+    ],
+    "nozzle_temperature": [
+        "215"
+    ],
+    "pressure_advance": [
+        "0.036"
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PETG Basic @WonderMaker ZR",
+    "inherits": "WonderMaker PETG Basic @base",
+    "from": "system",
+    "setting_id": "GFSG70_35",
+    "instantiation": "true",
+    "compatible_printers": [
+        "WonderMaker ZR 0.4 nozzle"
+    ],
+    "filament_flow_ratio": [
+        "0.931"
+    ],
+    "filament_max_volumetric_speed": [
+        "16"
+    ],
+    "nozzle_temperature": [
+        "240"
+    ],
+    "pressure_advance": [
+        "0.03"
+    ]
+}

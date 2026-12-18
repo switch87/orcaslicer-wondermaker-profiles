@@ -1,0 +1,23 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PLA Basic @WonderMaker ZR",
+    "inherits": "WonderMaker PLA Basic @base",
+    "from": "system",
+    "setting_id": "GFSA70_22",
+    "instantiation": "true",
+    "compatible_printers": [
+        "WonderMaker ZR 0.4 nozzle"
+    ],
+    "filament_flow_ratio": [
+        "0.912"
+    ],
+    "nozzle_temperature": [
+        "215"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "220"
+    ],
+    "pressure_advance": [
+        "0.022"
+    ]
+}
