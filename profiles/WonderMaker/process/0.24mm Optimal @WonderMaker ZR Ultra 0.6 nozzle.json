@@ -5,6 +5,7 @@
     "from": "system",
     "setting_id": "GP069",
     "instantiation": "true",
+    "min_width_top_surface": "300%",
     "description": "Compared with the default profile of a 0.6 mm nozzle, it has a smaller layer height, and results in less apparent layer lines and slight higher printing quality, but longer printing time.",
     "elefant_foot_compensation": "0.15",
     "smooth_coefficient": "150",
@@ -37,7 +38,7 @@
     "wipe_tower_extra_rib_length": "8",
     "wipe_tower_wall_type": "rib",
     "inner_wall_speed": "100",
-    "internal_solid_infill_pattern": "rectilinear",
+    "internal_solid_infill_pattern": "monotonic",
     "internal_solid_infill_speed": "120",
     "sparse_infill_speed": "120"
 }

@@ -5,6 +5,15 @@
     "from": "system",
     "setting_id": "GFSB71_03",
     "instantiation": "true",
+    "fan_max_speed": [
+        "80"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "nozzle_temperature": [
+        "260"
+    ],
     "filament_max_volumetric_speed": [
         "14"
     ],
@@ -24,7 +33,7 @@
         "3"
     ],
     "filament_flow_ratio": [
-        "0.93"
+        "0.95"
     ],
     "filament_type": [
         "ASA"

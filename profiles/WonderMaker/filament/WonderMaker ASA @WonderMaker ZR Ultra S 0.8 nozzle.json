@@ -1,7 +1,7 @@
 {
     "type": "filament",
     "name": "WonderMaker ASA @WonderMaker ZR Ultra S 0.8 nozzle",
-    "inherits": "WonderMaker ASA @base",
+    "inherits": "WonderMaker ASA @WonderMaker ZR Ultra S",
     "from": "system",
     "setting_id": "GFSB71_05",
     "instantiation": "true",
@@ -28,12 +28,6 @@
     ],
     "pressure_advance": [
         "0.016"
-    ],
-    "activate_chamber_temp_control": [
-        "1"
-    ],
-    "chamber_temperatures": [
-        "60"
     ],
     "compatible_printers": [
         "WonderMaker ZR Ultra S 0.8 nozzle"
