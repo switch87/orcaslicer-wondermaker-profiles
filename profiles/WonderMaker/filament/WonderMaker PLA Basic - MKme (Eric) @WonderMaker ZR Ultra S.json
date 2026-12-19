@@ -1,0 +1,39 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PLA Basic - MKme (Eric) @WonderMaker ZR Ultra S",
+    "inherits": "WonderMaker PLA Basic @WonderMaker ZR Ultra S",
+    "from": "system",
+    "setting_id": "GFSA70_MKME",
+    "instantiation": "true",
+    "description": "PLA Basic settings from MKme (Eric), https://github.com/MKme/WonderMaker-ZR-Ultra-S",
+    "compatible_printers": [
+        "WonderMaker ZR Ultra S 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "fan_min_speed": [
+        "80"
+    ],
+    "filament_flow_ratio": [
+        "0.92"
+    ],
+    "nozzle_temperature": [
+        "210"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "215"
+    ],
+    "pressure_advance": [
+        "0.024"
+    ],
+    "slow_down_min_speed": [
+        "10"
+    ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "65"
+    ]
+}

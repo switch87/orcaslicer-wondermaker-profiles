@@ -1,0 +1,33 @@
+{
+    "type": "filament",
+    "name": "WonderMaker PETG Basic - MKme (Eric) @WonderMaker ZR Ultra S",
+    "inherits": "WonderMaker PETG Basic @WonderMaker ZR Ultra S",
+    "from": "system",
+    "setting_id": "GFSG70_MKME",
+    "instantiation": "true",
+    "description": "PETG Basic settings from MKme (Eric), https://github.com/MKme/WonderMaker-ZR-Ultra-S",
+    "compatible_printers": [
+        "WonderMaker ZR Ultra S 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_flow_ratio": [
+        "0.86"
+    ],
+    "overhang_fan_speed": [
+        "100"
+    ],
+    "pressure_advance": [
+        "0.024"
+    ],
+    "reduce_fan_stop_start_freq": [
+        "0"
+    ],
+    "slow_down_min_speed": [
+        "5"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "75"
+    ]
+}

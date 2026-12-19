@@ -1,0 +1,28 @@
+{
+    "type": "process",
+    "name": "0.20mm Standard PETG - MKme (Eric) @WonderMaker ZR Ultra",
+    "inherits": "0.20mm Standard @WonderMaker ZR Ultra",
+    "from": "system",
+    "setting_id": "GP015_MKME_PETG",
+    "instantiation": "true",
+    "description": "0.20 mm PETG settings from MKme (Eric), https://github.com/MKme/WonderMaker-ZR-Ultra-S",
+    "compatible_printers": [
+        "WonderMaker ZR Ultra 0.4 nozzle",
+        "WonderMaker ZR Ultra S 0.4 nozzle"
+    ],
+    "accel_to_decel_enable": "1",
+    "bridge_flow": "1.05",
+    "brim_type": "no_brim",
+    "default_acceleration": "5000",
+    "gap_infill_speed": "150",
+    "inner_wall_acceleration": "5000",
+    "internal_bridge_flow": "1.1",
+    "internal_bridge_speed": "25",
+    "outer_wall_acceleration": "4000",
+    "precise_outer_wall": "0",
+    "small_perimeter_speed": "40",
+    "sparse_infill_density": "10%",
+    "thick_internal_bridges": "0",
+    "top_surface_speed": "50",
+    "travel_acceleration": "6000"
+}

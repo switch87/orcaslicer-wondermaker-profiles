@@ -117,6 +117,33 @@ narrow strips no longer get their own top pattern.
 Nothing else differs from the Wonderprint-Orca set. The changes are made by
 `tools/refine.py`, which checks that no other setting of any profile changes.
 
+## MKme's PLA and PETG presets
+
+Eric (MKme) published his tuned PLA and PETG presets for the ZR Ultra S in
+[MKme/WonderMaker-ZR-Ultra-S](https://github.com/MKme/WonderMaker-ZR-Ultra-S).
+His overrides are included here as four system profiles, with his name and the
+source link in each profile's description:
+
+| Profile | Based on |
+|---|---|
+| **WonderMaker PLA Basic - MKme (Eric) @WonderMaker ZR Ultra S** | WonderMaker PLA Basic @WonderMaker ZR Ultra S |
+| **WonderMaker PETG Basic - MKme (Eric) @WonderMaker ZR Ultra S** | WonderMaker PETG Basic @WonderMaker ZR Ultra S |
+| **0.20mm Standard - MKme (Eric) @WonderMaker ZR Ultra** | 0.20mm Standard @WonderMaker ZR Ultra |
+| **0.20mm Standard PETG - MKme (Eric) @WonderMaker ZR Ultra** | 0.20mm Standard @WonderMaker ZR Ultra |
+
+For PLA: flow ratio 0.92, 215 °C first layer and 210 °C after, pressure advance
+0.024, minimum fan speed 80 %, minimum speed 10 mm/s and textured plate 65/60 °C.
+For PETG: flow ratio 0.86, pressure advance 0.024, overhang fan 100 %, fan stop
+and start frequency off, minimum speed 5 mm/s and SuperTack first layer 75 °C.
+The PLA process uses 100 % sparse infill and the PETG process 10 % with reduced
+bridge speeds and flow, thicker internal bridges off and lower top-surface
+speed; both use lower accelerations and no brim. The full values are in the
+four profile files and in `tools/refine.py`.
+
+MKme's repository has no license file, so his preset files are not copied.
+`tools/refine.py` recreates his setting overrides as new profiles inheriting
+from the newer per-printer profiles in this set.
+
 ## Updating from a newer Wonderprint-Orca release
 
 Take `resources/profiles/WonderMaker.json` and `resources/profiles/WonderMaker/`

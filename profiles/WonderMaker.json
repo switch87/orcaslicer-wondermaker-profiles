@@ -286,6 +286,14 @@
     {
       "name": "0.24mm Draft @WonderMaker ZR",
       "sub_path": "process/0.24mm Draft @WonderMaker ZR.json"
+    },
+    {
+      "name": "0.20mm Standard - MKme (Eric) @WonderMaker ZR Ultra",
+      "sub_path": "process/0.20mm Standard - MKme (Eric) @WonderMaker ZR Ultra.json"
+    },
+    {
+      "name": "0.20mm Standard PETG - MKme (Eric) @WonderMaker ZR Ultra",
+      "sub_path": "process/0.20mm Standard PETG - MKme (Eric) @WonderMaker ZR Ultra.json"
     }
   ],
   "filament_list": [
@@ -944,6 +952,14 @@
     {
       "name": "3D Aura PLA PRO@WonderMaker ZR Ultra S",
       "sub_path": "filament/3D Aura/3D Aura PLA PRO@WonderMaker ZR Ultra S.json"
+    },
+    {
+      "name": "WonderMaker PLA Basic - MKme (Eric) @WonderMaker ZR Ultra S",
+      "sub_path": "filament/WonderMaker PLA Basic - MKme (Eric) @WonderMaker ZR Ultra S.json"
+    },
+    {
+      "name": "WonderMaker PETG Basic - MKme (Eric) @WonderMaker ZR Ultra S",
+      "sub_path": "filament/WonderMaker PETG Basic - MKme (Eric) @WonderMaker ZR Ultra S.json"
     }
   ],
   "machine_list": [
